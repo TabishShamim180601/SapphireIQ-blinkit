@@ -15,43 +15,43 @@ The BlinkIT Grocery dataset consisted of 8,523 rows and 12 original columns, cov
 - Outlier Detection and Feature Creation: The Interquartile Range (IQR) method was applied to identify unusual values, while zero visibility values were flagged for further investigation. Additional fields, including Weight Status, Cleaned Fat Content, outlier indicators, Rating Category, Weight Category, Sales Category, Visibility Status, Sales (bins) and Index, were created to support data quality assessment and exploratory analysis.
 
 4. KPI definitions
-Total Sales =
+ - Total Sales =
 SUM('BlinkIT'[Sales])
 
 
-Average Sales =
+ - Average Sales =
 AVERAGE('BlinkIT'[Sales])
 
 
-Average Rating =
+ - Average Rating =
 AVERAGE('BlinkIT'[Rating])
 
 
-Total Records =
+ - Total Records =
 COUNTROWS('BlinkIT')
 
 
-Total Products =
+ - Total Products =
 DISTINCTCOUNT('BlinkIT'[Item Identifier])
 
 
-Total Outlets =
+ - Total Outlets =
 DISTINCTCOUNT('BlinkIT'[Outlet Identifier])
 
 
-Total Categories =
+ - Total Categories =
 DISTINCTCOUNT('BlinkIT'[Item Type])
 
 
-Average Weight =
+ - Average Weight =
 AVERAGE('BlinkIT'[Item Weight])
 
 
-Average Visibility =
+ - Average Visibility =
 AVERAGE('BlinkIT'[Item Visibility])
 
 
-Average Sales per Outlet =
+ - Average Sales per Outlet =
 DIVIDE(
     [Total Sales],
     [Total Outlets],
@@ -59,7 +59,7 @@ DIVIDE(
 )
 
 
-Sales Contribution % =
+ - Sales Contribution % =
 DIVIDE(
     [Total Sales],
     CALCULATE(
@@ -70,14 +70,14 @@ DIVIDE(
 )
 
 
-Missing Weight Count =
+ - Missing Weight Count =
 COALESCE(
     COUNTBLANK('BlinkIT'[Item Weight]),
     0
 )
 
 
-Missing Weight % =
+ - Missing Weight % =
 DIVIDE(
     [Missing Weight Count],
     [Total Records],
@@ -85,7 +85,7 @@ DIVIDE(
 )
 
 
-Duplicate Records =
+ - Duplicate Records =
 COUNTROWS('BlinkIT') -
 COUNTROWS(
     SUMMARIZE(
@@ -106,7 +106,7 @@ COUNTROWS(
 )
 
 
-Zero Visibility Count =
+ - Zero Visibility Count =
 COALESCE(
     CALCULATE(
         COUNTROWS('BlinkIT'),
@@ -116,7 +116,7 @@ COALESCE(
 )
 
 
-Visibility Outlier Count =
+ - Visibility Outlier Count =
 COALESCE(
     CALCULATE(
         COUNTROWS('BlinkIT'),
@@ -126,7 +126,7 @@ COALESCE(
 )
 
 
-Rating Outlier Count =
+ - Rating Outlier Count =
 COALESCE(
     CALCULATE(
         COUNTROWS('BlinkIT'),
@@ -136,7 +136,7 @@ COALESCE(
 )
 
 
-Sales Outlier Count =
+ - Sales Outlier Count =
 COALESCE(
     CALCULATE(
         COUNTROWS('BlinkIT'),
@@ -146,7 +146,7 @@ COALESCE(
 )
 
 
-Weight Outlier Count =
+ - Weight Outlier Count =
 COALESCE(
     CALCULATE(
         COUNTROWS('BlinkIT'),
@@ -156,7 +156,7 @@ COALESCE(
 )
 
 
-Visibility Sales Correlation =
+ - Visibility Sales Correlation =
 VAR T =
     FILTER(
         'BlinkIT',
@@ -189,7 +189,7 @@ RETURN
     DIVIDE(Numerator, Denominator)
 
 
-Weight Sales Correlation =
+ - Weight Sales Correlation =
 VAR T =
     FILTER(
         'BlinkIT',
@@ -222,7 +222,7 @@ RETURN
     DIVIDE(Numerator, Denominator)
 
 
-Rating Sales Correlation =
+ - Rating Sales Correlation =
 VAR T =
     FILTER(
         'BlinkIT',
@@ -291,7 +291,7 @@ RETURN
     DIVIDE(Numerator, Denominator)
 
 
-Product Performance =
+ - Product Performance =
 VAR Benchmark =
     CALCULATE(
         [Average Sales],
@@ -319,7 +319,7 @@ RETURN
     )
 
 
-Correlation Factors =
+ - Correlation Factors =
 DATATABLE(
     "Factor", STRING,
     {
@@ -331,7 +331,7 @@ DATATABLE(
 )
 
 
-Correlation Value =
+ - Correlation Value =
 SWITCH(
     SELECTEDVALUE('Correlation Factors'[Factor]),
     "Item Visibility",
