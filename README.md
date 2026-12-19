@@ -255,7 +255,7 @@ RETURN
     DIVIDE(Numerator, Denominator)
 
 
-Establishment Year Sales Correlation =
+ - Establishment Year Sales Correlation =
 VAR T =
     FILTER(
         'BlinkIT',
@@ -305,7 +305,7 @@ RETURN
     )
 
 
-Outlet Performance =
+ - Outlet Performance =
 VAR Benchmark =
     CALCULATE(
         [Average Sales],
