@@ -346,6 +346,13 @@ SWITCH(
 )
 
 5. Dashboard preview
+<img width="506" height="287" alt="dashboard1" src="https://github.com/user-attachments/assets/63235fef-b544-4401-90fb-821b9d547c5a" />
+
+<img width="508" height="289" alt="dashboard2" src="https://github.com/user-attachments/assets/a7d859f9-b2d8-49ab-a720-3bdabfebebb7" />
+
+<img width="508" height="286" alt="dashboard3" src="https://github.com/user-attachments/assets/ca29fbfe-3dcd-4dcc-88fd-40958015cdc0" />
+
+<img width="506" height="287" alt="dashboard4" src="https://github.com/user-attachments/assets/d130b836-2a29-4997-8141-f2e5e64f978f" />
 
 6. Key findings
 - Overall Sales Performance: BlinkIT generated total sales of 1,201,681.49, with average sales of 140.99 per record and an average customer rating of 3.97 across 1,559 unique products and 10 outlets.
